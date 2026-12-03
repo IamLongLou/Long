@@ -1,0 +1,6 @@
+{
+  "name": "MultiAIChat-LongLou",
+  "description": "Multi-AI Chat Desktop workbench (Tauri 2 + React) opened in web preview mode from IamLongLou/AI-Software-Factory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
